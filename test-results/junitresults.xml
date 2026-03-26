@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites disabled="0" errors="0" failures="0" tests="10" time="0.038">
+ <testsuite name="Mock Assessment: Reviews API" timestamp="2026-03-27T12:03:57" hostname="localhost" time="0.019" errors="0" tests="0" skipped="0" disabled="0" failures="0">
+ </testsuite>
+ <testsuite name="Mock Assessment: Reviews API.Review Model and Schema" timestamp="2026-03-27T12:03:57" hostname="localhost" time="0.001" errors="0" tests="4" skipped="0" disabled="0" failures="0">
+  <testcase classname="Mock Assessment: Reviews API.Review Model and Schema" name="TC1: should define and export the Review model correctly with all four required fields" time="0.001" />
+  <testcase classname="Mock Assessment: Reviews API.Review Model and Schema" name="TC2: should have correct validation on username (String, required, trim, minLength 3) and productId (String, required, trim)" time="0" />
+  <testcase classname="Mock Assessment: Reviews API.Review Model and Schema" name="TC3: should have correct validation on rating (Number, required, min 1, max 5) and reviewText (String, required, minLength 10, maxLength 500)" time="0" />
+  <testcase classname="Mock Assessment: Reviews API.Review Model and Schema" name="TC4: should have timestamps enabled on the schema" time="0" />
+ </testsuite>
+ <testsuite name="Mock Assessment: Reviews API.Review Controllers" timestamp="2026-03-27T12:03:57" hostname="localhost" time="0.018" errors="0" tests="6" skipped="0" disabled="0" failures="0">
+  <testcase classname="Mock Assessment: Reviews API.Review Controllers" name="TC5: POST /reviews should call Review.create with request body and return status 201 with the new review" time="0.012" />
+  <testcase classname="Mock Assessment: Reviews API.Review Controllers" name="TC6: POST /reviews should trigger the error handler if creation fails" time="0.001" />
+  <testcase classname="Mock Assessment: Reviews API.Review Controllers" name="TC7: GET /reviews should call Review.find and return all reviews with status 200" time="0.001" />
+  <testcase classname="Mock Assessment: Reviews API.Review Controllers" name="TC8: GET /reviews/:id should call Review.findById with correct ID and return status 200 with the review when found" time="0.001" />
+  <testcase classname="Mock Assessment: Reviews API.Review Controllers" name="TC9: GET /reviews/:id should return status 404 with message &quot;Review not found&quot; when review does not exist" time="0.002" />
+  <testcase classname="Mock Assessment: Reviews API.Review Controllers" name="TC10: All three controllers should use try...catch for error handling" time="0.001" />
+ </testsuite>
+</testsuites>
